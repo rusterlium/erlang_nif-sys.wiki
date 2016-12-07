@@ -1,4 +1,9 @@
-Notes for releasing ruster_unsafe:
+## Notes for releasing erlang_nif-sys:
+
+- `cargo release --dry-run`
+- `cargo release`
+
+## Old version, before cargo release:
 
 - Ensure current Rust is installed.
 - `cargo clean`
@@ -14,4 +19,7 @@ Notes for releasing ruster_unsafe:
 - Open Account Settings to get login command (something like `cargo login asdkhfjskhfd`).  Run it.
 - `cargo package`. Inspect resulting `target/package/*.crate` file for sensible size.
 - `cargo publish`. Visit https://crates.io/crates/ruster_unsafe/, make sure everything looks right.
+
+
+
  
