@@ -1,5 +1,5 @@
 ## Notes for releasing erlang_nif-sys:
-
+- `cargo install cargo-release`
 - `cargo release --dry-run`
 - `cargo release`
 
