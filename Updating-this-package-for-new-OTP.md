@@ -5,4 +5,6 @@
 3. Add tests.
  - Add Rust NIFs invoking some or all new nif api functions to https://github.com/rusterlium/erlang_nif-sys/blob/master/tests/testapp/crates/mynifmod/src/lib.rs .
  - Add Erlang invocations of the Rust NIFs to https://github.com/rusterlium/erlang_nif-sys/blob/master/tests/testapp/mynifmod.erl .
+ - Run tests with `cargo test` (IIRC).
+ - Update https://github.com/rusterlium/erlang_nif-sys/blob/master/.travis.yml and https://github.com/rusterlium/erlang_nif-sys/blob/master/appveyor.yml with references to current Erlang version.
 
